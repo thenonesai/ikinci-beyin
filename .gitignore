@@ -1,0 +1,8 @@
+# Kişisel kasa içeriğini yanlışlıkla yayımlamamak için:
+# kendi kasanı GitHub'a koyacaksan bu satırları bilerek kaldır.
+daylog/*.md
+inbox/*
+!inbox/Buraya At.md
+.claude/settings.local.json
+.DS_Store
+.obsidian/workspace*.json
