@@ -60,6 +60,7 @@ claude
 
 - **Uyması garanti değil.** `CLAUDE.md` bir bağlamdır; Claude çoğu zaman uyar ama yüzde yüz değil. Kesin olması gereken şeyler için hook kullan.
 - **Notlar büyüyünce.** Claude her şeyi her seferinde okuyamaz. `Core.md` dosyasını kısa tut, ayrıntıyı alt notlara bırak; Claude gerektiğinde o notu açar.
+- **Uzun günlük.** Claude Code çok uzun hook çıktısını bağlama almaz. Bu yüzden açılış hook'u uzun bir günlüğün yalnızca son bölümünü verir (en yeni işler ve "Yarım kalanlar"); öncesi gerekirse Claude dosyayı açar. Sınırlar `oturum-baslat.sh` dosyasının başında.
 - **Gizlilik.** Dosyalar bilgisayarında durur, ama Claude bir notu okuduğunda içeriği modele gönderilir. Şifre, kart numarası, kimlik numarası, API anahtarı yazma; kurallar Claude'a da bunu yasaklar.
 - **Yanlış not.** Claude bazen yanlış bir şey not edebilir. Notlar düz yazı; açıp düzelt. Tekrar eden hataları `notes/Sistem Hataları.md` dosyasına yazdır ve kuralları ona göre değiştir.
 - **Başkasının kasası.** Hook'lar bilgisayarında komut çalıştırır. Başkasından aldığın bir kasayı açmadan önce `.claude/` klasörüne bak.
